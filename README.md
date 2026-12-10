@@ -15,3 +15,13 @@ Full archive and release details at [newaimodels.org](https://newaimodels.org/).
 | 2026-12-04 | [Qwen4-35B-A3B](https://newaimodels.org/models/qwen4-35b-a3b) |
 | 2026-12-03 | [MiniMax-M4](https://newaimodels.org/models/minimax-m4) |
 | 2026-12-02 | [Gemini 4 Live](https://newaimodels.org/models/gemini-4-live) |
+| 2026-12-01 | [Amazon Ergo 1.0](https://newaimodels.org/models/amazon-ergo) |
+| 2026-11-30 | [Olmicro](https://newaimodels.org/releases/2026-11-30) |
+| 2026-11-24 | [MAGI-2 (480B)](https://newaimodels.org/models/magi-2) |
+| 2026-11-20 | [Inkling 2 Mini](https://newaimodels.org/models/inkling-2-mini) |
+| 2026-11-18 | [SEA-LION v5](https://newaimodels.org/models?q=SEA-LION%20v5) |
+| 2026-11-17 | [GPT-6.2 Astra](https://newaimodels.org/models/gpt-6-2-astra) |
+| 2026-11-17 | [GPT-6.2 Sol](https://newaimodels.org/models/gpt-6-2-sol) |
+| 2026-11-09 | [Claude Fable 5.2](https://newaimodels.org/models/claude-fable-5-2) |
+| 2026-11-09 | [Seedream 5.5](https://newaimodels.org/models?q=Seedream%205.5) |
+| 2026-11-05 | [Inkling 2 Small](https://newaimodels.org/models?q=Inkling%202%20Small) |
