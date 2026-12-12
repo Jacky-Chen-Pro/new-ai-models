@@ -6,6 +6,8 @@ Full archive and release details at [newaimodels.org](https://newaimodels.org/).
 
 | Date (UTC) | Model |
 | --- | --- |
+| 2026-12-11 | [GPT-6.3 Astra](https://newaimodels.org/models?q=GPT-6.3%20Astra) |
+| 2026-12-11 | [Inkling 2 Mini Base](https://newaimodels.org/models?q=Inkling%202%20Mini%20Base) |
 | 2026-12-09 | [Midjourney V9](https://newaimodels.org/models?q=Midjourney%20V9) |
 | 2026-12-09 | [Nanbeige4.3-3B](https://newaimodels.org/models?q=Nanbeige4.3-3B) |
 | 2026-12-08 | [Muse Ember 1.1](https://newaimodels.org/models/muse-ember-1-1) |
