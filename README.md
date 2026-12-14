@@ -6,6 +6,7 @@ Full archive and release details at [newaimodels.org](https://newaimodels.org/).
 
 | Date (UTC) | Model |
 | --- | --- |
+| 2026-12-12 | [Bienenelfe-Mini](https://newaimodels.org/models?q=Bienenelfe-Mini) |
 | 2026-12-11 | [GPT-6.3 Astra](https://newaimodels.org/models?q=GPT-6.3%20Astra) |
 | 2026-12-11 | [Inkling 2 Mini Base](https://newaimodels.org/models?q=Inkling%202%20Mini%20Base) |
 | 2026-12-09 | [Midjourney V9](https://newaimodels.org/models?q=Midjourney%20V9) |
