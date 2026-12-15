@@ -6,6 +6,9 @@ Full archive and release details at [newaimodels.org](https://newaimodels.org/).
 
 | Date (UTC) | Model |
 | --- | --- |
+| 2026-12-14 | [DeepSeek-V4.1-Flash-1214](https://newaimodels.org/models?q=DeepSeek-V4.1-Flash-1214) |
+| 2026-12-14 | [MiniMax-M4-Highspeed](https://newaimodels.org/models?q=MiniMax-M4-Highspeed) |
+| 2026-12-14 | [SenseNova 6.9 Flash](https://newaimodels.org/models?q=SenseNova%206.9%20Flash) |
 | 2026-12-12 | [Bienenelfe-Mini](https://newaimodels.org/models?q=Bienenelfe-Mini) |
 | 2026-12-11 | [GPT-6.3 Astra](https://newaimodels.org/models?q=GPT-6.3%20Astra) |
 | 2026-12-11 | [Inkling 2 Mini Base](https://newaimodels.org/models?q=Inkling%202%20Mini%20Base) |
