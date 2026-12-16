@@ -6,6 +6,7 @@ Full archive and release details at [newaimodels.org](https://newaimodels.org/).
 
 | Date (UTC) | Model |
 | --- | --- |
+| 2026-12-15 | [PixVerse V7](https://newaimodels.org/models?q=PixVerse%20V7) |
 | 2026-12-14 | [DeepSeek-V4.1-Flash-1214](https://newaimodels.org/models?q=DeepSeek-V4.1-Flash-1214) |
 | 2026-12-14 | [MiniMax-M4-Highspeed](https://newaimodels.org/models?q=MiniMax-M4-Highspeed) |
 | 2026-12-14 | [SenseNova 6.9 Flash](https://newaimodels.org/models?q=SenseNova%206.9%20Flash) |
